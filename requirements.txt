@@ -1,0 +1,5 @@
+#Python 3.12.3
+pandas
+pymysql
+python-dotenv
+ipykernel
